@@ -1,0 +1,8 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Snowflake credentials
+course/SnowpipeStreamingDemo/profile.json
+course/SnowpipeStreamingDemo/*.p8
+course/SnowpipeStreamingDemo/*.pub
